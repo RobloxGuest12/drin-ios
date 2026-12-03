@@ -1,0 +1,9 @@
+Package: com.robloxguest12.drin
+Name: Drin
+Version: 0.3.0
+Architecture: iphoneos-arm
+Description: Durian Package Manager for jailbroken iOS
+Maintainer: RobloxGuest12 roblox222guest.blox@proton.me
+Author: RobloxGuest12
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
